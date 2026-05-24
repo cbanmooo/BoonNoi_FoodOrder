@@ -1,0 +1,12 @@
+--- รายงานโครงสร้างไฟล์: C:\E DRIVE\python\BoonNoi_FoodOrder ---
+วันที่รายงาน: 2026-05-07 15:44:32
+
+📂 [Folder] BoonNoi_FoodOrder/
+  📄 all_locate.csv (0.18 KB)
+  📄 app.py (7.57 KB)
+  📄 filereport.txt (0.00 KB)
+  📄 foodlist.csv (5.46 KB)
+  📄 manlist.csv (0.17 KB)
+  📄 manlist_aot.csv (0.19 KB)
+  📄 manlist_julabhorn.csv (0.21 KB)
+  📄 requirements.txt (0.02 KB)
